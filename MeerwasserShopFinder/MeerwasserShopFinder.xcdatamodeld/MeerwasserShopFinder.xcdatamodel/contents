@@ -1,0 +1,57 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<model type="com.apple.IDECoreDataModeler.DataModel" documentVersion="1.0" lastSavedToolsVersion="23788.4" systemVersion="24G90" minimumToolsVersion="Automatic" sourceLanguage="Swift" userDefinedModelVersionIdentifier="">
+    <entity name="Item" representedClassName="Item" syncable="YES" codeGenerationType="class">
+        <attribute name="timestamp" optional="YES" attributeType="Date" usesScalarValueType="NO"/>
+    </entity>
+    <entity name="ShopItem" representedClassName="ShopItem" syncable="YES" codeGenerationType="class">
+        <attribute name="aquarien" optional="YES" attributeType="Boolean" usesScalarValueType="YES"/>
+        <attribute name="beleuchtung" optional="YES" attributeType="Boolean" usesScalarValueType="YES"/>
+        <attribute name="bemerkungen" optional="YES" attributeType="String"/>
+        <attribute name="bild1" optional="YES" attributeType="String"/>
+        <attribute name="bild2" optional="YES" attributeType="String"/>
+        <attribute name="bild3" optional="YES" attributeType="String"/>
+        <attribute name="bild4" optional="YES" attributeType="String"/>
+        <attribute name="bild5" optional="YES" attributeType="String"/>
+        <attribute name="bild6" optional="YES" attributeType="String"/>
+        <attribute name="bild7" optional="YES" attributeType="String"/>
+        <attribute name="bild8" optional="YES" attributeType="String"/>
+        <attribute name="bild9" optional="YES" attributeType="String"/>
+        <attribute name="bild10" optional="YES" attributeType="String"/>
+        <attribute name="eigenerText" optional="YES" attributeType="String"/>
+        <attribute name="email" optional="YES" attributeType="String"/>
+        <attribute name="fax" optional="YES" attributeType="String"/>
+        <attribute name="fische" optional="YES" attributeType="Boolean" usesScalarValueType="YES"/>
+        <attribute name="futtertiere" optional="YES" attributeType="Boolean" usesScalarValueType="YES"/>
+        <attribute name="gesamtSchaubeckenLiterMW" optional="YES" attributeType="Integer 64" usesScalarValueType="YES"/>
+        <attribute name="gesamtSchaubeckenLiterSuess" optional="YES" attributeType="Integer 64" usesScalarValueType="YES"/>
+        <attribute name="gesamtSchaubeckenMWAnzahl" optional="YES" attributeType="Integer 64" usesScalarValueType="YES"/>
+        <attribute name="gesamtSchaubeckenSuessAnzahl" optional="YES" attributeType="Integer 64" usesScalarValueType="YES"/>
+        <attribute name="gesamtVerkaufsbeckenLiterMW" optional="YES" attributeType="Integer 64" usesScalarValueType="YES"/>
+        <attribute name="gesamtVerkaufsbeckenLiterSuess" optional="YES" attributeType="Integer 64" usesScalarValueType="YES"/>
+        <attribute name="gesamtVerkaufsbeckenMWAnzahl" optional="YES" attributeType="Integer 64" usesScalarValueType="YES"/>
+        <attribute name="gesamtVerkaufsbeckenSuessAnzahl" optional="YES" attributeType="Integer 64" usesScalarValueType="YES"/>
+        <attribute name="index" optional="YES" attributeType="Integer 64" usesScalarValueType="YES"/>
+        <attribute name="ladenflaecheMeerwasser" optional="YES" attributeType="Integer 64" usesScalarValueType="YES"/>
+        <attribute name="ladenflaecheSonstiges" optional="YES" attributeType="Integer 64" usesScalarValueType="YES"/>
+        <attribute name="ladenflaecheSumme" optional="YES" attributeType="Integer 64" usesScalarValueType="YES"/>
+        <attribute name="ladenlokal" optional="YES" attributeType="Boolean" usesScalarValueType="YES"/>
+        <attribute name="latitude" optional="YES" attributeType="Double" usesScalarValueType="YES"/>
+        <attribute name="longitude" optional="YES" attributeType="Double" usesScalarValueType="YES"/>
+        <attribute name="meerwasser" optional="YES" attributeType="Boolean" usesScalarValueType="YES"/>
+        <attribute name="mobile" optional="YES" attributeType="String"/>
+        <attribute name="name" optional="YES" attributeType="String"/>
+        <attribute name="openinghours" optional="YES" attributeType="String"/>
+        <attribute name="phone" optional="YES" attributeType="String"/>
+        <attribute name="smallimage" optional="YES" attributeType="String"/>
+        <attribute name="sonstigeSortimente" optional="YES" attributeType="String"/>
+        <attribute name="steinkorallen" optional="YES" attributeType="Boolean" usesScalarValueType="YES"/>
+        <attribute name="street" optional="YES" attributeType="String"/>
+        <attribute name="suesswasser" optional="YES" attributeType="Boolean" usesScalarValueType="YES"/>
+        <attribute name="technik" optional="YES" attributeType="Boolean" usesScalarValueType="YES"/>
+        <attribute name="terraristik" optional="YES" attributeType="Boolean" usesScalarValueType="YES"/>
+        <attribute name="town" optional="YES" attributeType="String"/>
+        <attribute name="website" optional="YES" attributeType="String"/>
+        <attribute name="weichkorallen" optional="YES" attributeType="Boolean" usesScalarValueType="YES"/>
+        <attribute name="zip" optional="YES" attributeType="String"/>
+    </entity>
+</model>
