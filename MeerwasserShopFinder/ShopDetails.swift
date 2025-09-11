@@ -80,7 +80,6 @@ struct ShopDetailView: View {
     private func imageView(for nameOrURL: String) -> some View {
         let trimmed = nameOrURL.trimmingCharacters(in: .whitespacesAndNewlines)
         
-        #if os(macOS)
         if trimmed.lowercased().hasPrefix("http") || trimmed.lowercased().hasPrefix("www.") {
             let urlStr = trimmed.lowercased().hasPrefix("http") ? trimmed : "https://\(trimmed)"
             if let url = URL(string: urlStr) {
@@ -98,31 +97,10 @@ struct ShopDetailView: View {
                 })
             }
         }
-        else if NSImage(named: trimmed) != nil {
+        else {
             return AnyView(Image((trimmed as NSString).deletingPathExtension).resizable().scaledToFill())
         }
-        #else
-        if trimmed.lowercased().hasPrefix("http") || trimmed.lowercased().hasPrefix("www.") {
-            let urlStr = trimmed.lowercased().hasPrefix("http") ? trimmed : "https://\(trimmed)"
-            if let url = URL(string: urlStr) {
-                return AnyView(AsyncImage(url: url) { phase in
-                    switch phase {
-                    case .empty:
-                        ProgressView()
-                    case .success(let img):
-                        img.resizable().scaledToFill()
-                    case .failure(_):
-                        Image(systemName: "photo").resizable().scaledToFit().foregroundColor(.secondary)
-                    @unknown default:
-                        Image(systemName: "photo").resizable().scaledToFit().foregroundColor(.secondary)
-                    }
-                })
-            }
-        }
-        else if UIImage(named: trimmed) != nil {
-            return AnyView(Image((trimmed as NSString).deletingPathExtension).resizable().scaledToFill())
-        }
-        #endif
+        
         return AnyView(Image(systemName: "photo").resizable().scaledToFit().foregroundColor(.secondary))
     }
 

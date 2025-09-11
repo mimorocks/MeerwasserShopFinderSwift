@@ -80,10 +80,17 @@ struct ContentView: View {
             #else
             .searchable(text: $searchText, prompt: Text(""))
             #endif
+            #if os(macOS)
+            .popover(item: $selectedShop) { shop in
+                ShopDetailView(shop: shop)
+            }
+            #else
             .sheet(item: $selectedShop) { shop in
                 ShopDetailView(shop: shop)
             }
+            #endif
             .toolbar {
+                #if os(iOS)
                 ToolbarItem(placement: .navigationBarTrailing) {
                     Button(action: {
                         let email = "support@thallos.de"
@@ -102,6 +109,26 @@ struct ContentView: View {
                     }
                     .accessibilityLabel("Kontakt aufnehmen")
                 }
+                #elseif os(macOS)
+                ToolbarItem(placement: .automatic) {
+                    Button(action: {
+                        let email = "support@thallos.de"
+                        let subject = "Allgemein Anfrage MeerwasserShopFinder"
+                        let subjectEncoded = subject.addingPercentEncoding(withAllowedCharacters: .urlQueryAllowed) ?? ""
+                        let urlString = "mailto:\(email)?subject=\(subjectEncoded)"
+                        if let url = URL(string: urlString) {
+                            #if os(iOS)
+                            UIApplication.shared.open(url)
+                            #elseif os(macOS)
+                            NSWorkspace.shared.open(url)
+                            #endif
+                        }
+                    }) {
+                        Label("Kontakt", systemImage: "envelope.fill")
+                    }
+                    .accessibilityLabel("Kontakt aufnehmen")
+                }
+                #endif
             }
         }
     }
