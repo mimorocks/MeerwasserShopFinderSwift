@@ -257,6 +257,33 @@ struct ShopDetailView: View {
                 }
 
                 Spacer(minLength: 8)
+                
+                Text("Geschlossen? Neue Öffnungszeiten? Sonstiges Feedback? Gib uns Bescheid!")
+                
+                Button(action: {
+                    let email = "support@thallos.de"
+                    let subject = "Feedback zu " + (shop.name ?? "Meerwasser Shop")
+                    let subjectEncoded = subject.addingPercentEncoding(withAllowedCharacters: .urlQueryAllowed) ?? ""
+                    let urlString = "mailto:\(email)?subject=\(subjectEncoded)"
+                    if let url = URL(string: urlString) {
+                        #if os(iOS)
+                        UIApplication.shared.open(url)
+                        #elseif os(macOS)
+                        NSWorkspace.shared.open(url)
+                        #endif
+                    }
+                }) {
+                    HStack {
+                        Image(systemName: "envelope.fill")
+                        Text("Feedback senden")
+                    }
+                    .padding(10)
+                    .frame(maxWidth: .infinity)
+                    .background(Color.accentColor.opacity(0.12))
+                    .foregroundColor(.accentColor)
+                    .cornerRadius(8)
+                }
+                .accessibilityLabel("Feedback senden an support@thallos.de")
             }
             .padding()
         }
