@@ -7,19 +7,19 @@
 	objects = {
 
 /* Begin PBXContainerItemProxy section */
-		7C2D60872E7089290084198E /* PBXContainerItemProxy */ = {
-			isa = PBXContainerItemProxy;
-			containerPortal = 7C2D606C2E7089280084198E /* Project object */;
-			proxyType = 1;
-			remoteGlobalIDString = 7C2D60732E7089280084198E;
-			remoteInfo = MeerwasserShopFinger;
-		};
 		7C2D60912E7089290084198E /* PBXContainerItemProxy */ = {
 			isa = PBXContainerItemProxy;
 			containerPortal = 7C2D606C2E7089280084198E /* Project object */;
 			proxyType = 1;
 			remoteGlobalIDString = 7C2D60732E7089280084198E;
 			remoteInfo = MeerwasserShopFinger;
+		};
+		7C9C457B2E72BFFE00A8CD6C /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 7C2D606C2E7089280084198E /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 7C2D60732E7089280084198E;
+			remoteInfo = MeerwasserShopFinder;
 		};
 /* End PBXContainerItemProxy section */
 
@@ -128,7 +128,7 @@
 			buildRules = (
 			);
 			dependencies = (
-				7C2D60882E7089290084198E /* PBXTargetDependency */,
+				7C9C457C2E72BFFE00A8CD6C /* PBXTargetDependency */,
 			);
 			fileSystemSynchronizedGroups = (
 				7C2D60892E7089290084198E /* MeerwasserShopFinderTests */,
@@ -256,15 +256,15 @@
 /* End PBXSourcesBuildPhase section */
 
 /* Begin PBXTargetDependency section */
-		7C2D60882E7089290084198E /* PBXTargetDependency */ = {
-			isa = PBXTargetDependency;
-			target = 7C2D60732E7089280084198E /* MeerwasserShopFinder */;
-			targetProxy = 7C2D60872E7089290084198E /* PBXContainerItemProxy */;
-		};
 		7C2D60922E7089290084198E /* PBXTargetDependency */ = {
 			isa = PBXTargetDependency;
 			target = 7C2D60732E7089280084198E /* MeerwasserShopFinder */;
 			targetProxy = 7C2D60912E7089290084198E /* PBXContainerItemProxy */;
+		};
+		7C9C457C2E72BFFE00A8CD6C /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = 7C2D60732E7089280084198E /* MeerwasserShopFinder */;
+			targetProxy = 7C9C457B2E72BFFE00A8CD6C /* PBXContainerItemProxy */;
 		};
 /* End PBXTargetDependency section */
 
