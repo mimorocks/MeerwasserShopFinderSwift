@@ -100,6 +100,26 @@ struct ContentView: View {
             .sheet(item: $selectedShop) { shop in
                 ShopDetailView(shop: shop)
             }
+            .toolbar {
+                ToolbarItem(placement: .navigationBarTrailing) {
+                    Button(action: {
+                        let email = "support@thallos.de"
+                        let subject = "Allgemein Anfrage MeerwasserShopFinder"
+                        let subjectEncoded = subject.addingPercentEncoding(withAllowedCharacters: .urlQueryAllowed) ?? ""
+                        let urlString = "mailto:\(email)?subject=\(subjectEncoded)"
+                        if let url = URL(string: urlString) {
+                            #if os(iOS)
+                            UIApplication.shared.open(url)
+                            #elseif os(macOS)
+                            NSWorkspace.shared.open(url)
+                            #endif
+                        }
+                    }) {
+                        Label("Kontakt", systemImage: "envelope.fill")
+                    }
+                    .accessibilityLabel("Kontakt aufnehmen")
+                }
+            }
         }
     }
 }
